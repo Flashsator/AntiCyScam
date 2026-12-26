@@ -1,8 +1,8 @@
 {
-  "version": 33,
-  "displayVersion": "v1.0.32",
-  "sha256": "59433bd275abc51bd171dc0d27b9e0f5481437ad67d0e8f32706f561513fb786",
-  "updatedAt": "2026-12-19T10:02:36+00:00",
-  "suspiciousNamesCount": 61959,
+  "version": 34,
+  "displayVersion": "v1.0.33",
+  "sha256": "07a35460b7e7c3abbe56809741523a79db5e66cac810e28c3c850850c19aa81f",
+  "updatedAt": "2026-12-26T10:59:13+00:00",
+  "suspiciousNamesCount": 61925,
   "warnedAccountsCount": 1
 }
